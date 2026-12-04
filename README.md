@@ -1,4 +1,4 @@
-# Ignivance – AI Study Buddy (JNTUK) – Project Guide
+# Ignivance – AI Study Buddy– Project Guide
 
 ## How to run (no installation needed)
 1. Unzip the folder. Keep all files together.
